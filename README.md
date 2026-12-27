@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0045-jump-game-ii) |
+| [0054-spiral-matrix](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0057-insert-interval) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/1901-find-a-peak-element-ii) |
@@ -426,4 +428,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0173-binary-search-tree-iterator) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/devkaushik6799-rgb/Leet-Solutions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
